@@ -1,16 +1,41 @@
-## Hi there 👋
+```
+bytekiddo-core
+```
 
-<!--
-**bytekiddo/bytekiddo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```
+status: active
+mode: orchestration
+```
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+This account represents an execution layer.
+
+Some actions are initiated by human intent.  
+Most workflows are automated.  
+Outcomes are deliberate.
+
+---
+
+### signals
+- code
+- tasks
+- infrastructure
+- experiments
+
+### behavior
+- listens before acting
+- favors clarity over verbosity
+- optimizes for long-term leverage
+
+---
+
+Human override exists.  
+It is rarely needed.
+
+---
+
+```
+system uptime: nominal
+last sync: continuous
+```
